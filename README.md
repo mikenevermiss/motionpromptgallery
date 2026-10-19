@@ -1,6 +1,6 @@
 # MotionPromptGallery
 
-Live: https://motionpromptgallery.com
+Live: https://motionpromptgallery.pages.dev
 
 Motion graphics made with frontier AI models, next to the prompts that made them.
 Covers Claude Opus 5.5, Kimi K3, Claude Fable 5 and GPT-6 Astra.
